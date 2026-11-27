@@ -1,5 +1,5 @@
 <div class="REQUIRED-bio"> 
-  <ul class="nav"> 
+  <ul class="nav" style="You can replace the default images with your own!"> 
     <li><a href="#bio"><img src="https://ella.janitorai.com/media-approved/r0jJUHHzblITARwfuIlVM.webp"></a></li> 
     <li><a href="#series"><img src="https://ella.janitorai.com/media-approved/hEkeCGxToWzGEw1uyJGw2.webp"></a></li>
     <li><a href="#dni"><img src="https://ella.janitorai.com/media-approved/HUgcBV0a7obXcc3ldHc_b.webp"></a></li>
@@ -184,7 +184,8 @@
 
   .profile-character-card-creator-name-link::before { /* Customizing creator name */
     content: "A gift from";
-    padding-right: 2px; /* KEEP THIS! So the text have space! */
+    padding-right: 2px; /* KEEP THIS! So the text has space! */
+    white-space: nowrap; /* KEEP THIS! So the text won't look weird on mobile */
   }
 
   .pp-cc-wrapper::after { /* "HOVER TO FLIP" text customizing */
